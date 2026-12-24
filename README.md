@@ -32,8 +32,8 @@ learns them from your matches. The kits' READMEs explain them.
 
 ## Updates
 
-Releases are named by the bot's version: GoldBot V13.0 is champion V13 in its first kit release (for
-Recharged 1.2.8), and V14.0 will bring the next champion.
+Releases are named by the bot's version: GoldBot V13.1 is champion V13 in its second kit release (for
+Recharged 1.2.11), and V14.0 will bring the next champion.
 
 Each kit checks this repository at every start. When a newer release is out, it downloads that release,
 checks its SHA-256, and replaces its own files in place. Your player name, disc image, settings,
